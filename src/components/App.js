@@ -1,11 +1,11 @@
-import { Routes, Route,  } from "react-router-dom";
+import { Routes, Route } from "react-router-dom";
 
 import Home from "./Home";
 import About from "./About";
-import Categories from "./Categories";
-import Category from "./Category";
+import Diplomas from "./Diplomas";
+import Diploma from "./Diploma";
+import Module from "./Module";
 import Header from "./Header";
-import Session from "./Session";
 import Register from "./Register";
 import Confirmation from "./Confirmation";
 
@@ -14,13 +14,13 @@ function App() {
     <div className="app">
       <Header />
       <Routes>
-        <Route path="/" element={<Home title="Welcome to Red30 Tech" />} />
+        <Route path="/" element={<Home title="RP Course Enrolment Portal" />} />
         <Route path="about" element={<About />} />
-        <Route path="categories" element={<Categories />}>
-          <Route path=":catId" element={<Category />}>
-            <Route path=":sessionId" element={<Session />} />
+        <Route path="diplomas" element={<Diplomas />}>
+          <Route path=":diplomaId" element={<Diploma />}>
+            <Route path=":moduleId" element={<Module />} />
           </Route>
-          <Route index element={<h3>Select a category from above</h3>} />
+          <Route index element={<h3>Select a diploma from above</h3>} />
         </Route>
         <Route path="register" element={<Register />} />
         <Route path="confirmed" element={<Confirmation />} />
@@ -31,7 +31,7 @@ function App() {
       </Routes>
 
       <footer className="container">
-        &copy;2022 | <a href="https://red30tech.com/">Red30 Tech</a>
+        ©2026 | Republic Polytechnic
       </footer>
     </div>
   );

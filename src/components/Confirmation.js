@@ -8,9 +8,9 @@ export default function Confirmation() {
       <h1>Thank You!</h1>
       {state && (
         <>
-          <p>{state.name}, You're now registered for Red30 Tech.</p>
+          <p>{state.name}, your interest has been registered.</p>
           <p>
-            We've sent more details to <strong>{state.email}</strong>.
+            More details have been sent to <strong>{state.email}</strong>.
           </p>
         </>
       )}
